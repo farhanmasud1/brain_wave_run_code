@@ -107,8 +107,11 @@ This implementation provides:
 If you use this repository in your research, please cite the corresponding published paper.
 ---
 # Author
+
 Farhan Masud Nayem
+
 Department of Computer Science and Engineering
+
 Netrokona University, Bangladesh
 
 ---
