@@ -22,6 +22,7 @@ Two publicly available EEG datasets were used.
 The datasets contain EEG statistical and spectral features for binary emotion recognition tasks such as:
 * Relaxed vs Not Relaxed
 * Funny/Happy vs Not Funny/Happy
+  Dataset link- https://www.kaggle.com/datasets/miwash/emotions-dataset/data
 ---
 # Machine Learning Models
 The repository includes the implementation of:
